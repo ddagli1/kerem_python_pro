@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İklim Değişikliği Sınavı</title>
+    <link rel="stylesheet" type="text/css" href="../static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>İklim Değişikliği Sınavı</h1>
+        <form action="/submit-quiz" method="POST">
+            
+            <!-- Soru 1 -->
+            <div class="question">
+                <h3>1. İklim değişikliğine hangi faktör en çok katkı sağlar?</h3>
+                <label>
+                    <input type="radio" name="q1" value="a">
+                    Ağaç dikmek
+                </label><br>
+                <label>
+                    <input type="radio" name="q1" value="b">
+                    Fabrikalarda fosil yakıt kullanmak
+                </label><br>
+                <label>
+                    <input type="radio" name="q1" value="c">
+                    Bisikletle seyahat etmek
+                </label>
+            </div>
+            
+            <!-- Soru 2 -->
+            <div class="question">
+                <h3>2. Hangi enerji kaynağı iklim değişikliğine daha az zarar verir?</h3>
+                <label>
+                    <input type="radio" name="q2" value="a">
+                    Güneş enerjisi
+                </label><br>
+                <label>
+                    <input type="radio" name="q2" value="b">
+                    Kömür
+                </label><br>
+                <label>
+                    <input type="radio" name="q2" value="c">
+                    Benzin
+                </label>
+            </div>
+
+            <!-- Soru 3 -->
+            <div class="question">
+                <h3>3. İklim değişikliği dünya genelinde hangi durumu artırır?</h3>
+                <label>
+                    <input type="radio" name="q3" value="a">
+                    Yağmur
+                </label><br>
+                <label>
+                    <input type="radio" name="q3" value="b">
+                    Kar
+                </label><br>
+                <label>
+                    <input type="radio" name="q3" value="c">
+                    Kuraklık ve sıcak hava dalgaları
+                </label>
+            </div>
+
+            <!-- Soru 4 -->
+            <div class="question">
+                <h3>4. İklim değişikliğini yavaşlatmak için ne yapmalıyız?</h3>
+                <label>
+                    <input type="radio" name="q4" value="a">
+                    Fosil yakıtları daha fazla kullanmak
+                </label><br>
+                <label>
+                    <input type="radio" name="q4" value="b">
+                    Yenilenebilir enerji kullanmak
+                </label><br>
+                <label>
+                    <input type="radio" name="q4" value="c">
+                    Plastik tüketimini artırmak
+                </label>
+            </div>
+
+            <!-- Soru 5 -->
+            <div class="question">
+                <h3>5. İklim değişikliğinin sonucu olarak deniz seviyeleri ne yapar?</h3>
+                <label>
+                    <input type="radio" name="q5" value="a">
+                    Düşer
+                </label><br>
+                <label>
+                    <input type="radio" name="q5" value="b">
+                    Değişmez
+                </label><br>
+                <label>
+                    <input type="radio" name="q5" value="c">
+                    Yükselir
+                </label>
+            </div>
+            
+            <button type="submit">Sonuçları Gönder</button>
+        </form>
+    </div>
+</body>
+</html>
